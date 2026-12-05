@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>కిటికీ · Kitiki — తెలుగు &amp; ఇంగ్లీష్ పుస్తకాలు</title>
+<meta name="description" content="Kitiki — Telugu and English books delivered to your doorstep. కథలోకి తొంగి చూడు · Peek into the story.">
+<meta name="theme-color" content="#1F6B57">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="img/icon-192.png">
+<link rel="icon" href="img/brand/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="img/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="canonical" href="https://kitikibooks.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kitiki · కిటికీ">
+<meta property="og:url" content="https://kitikibooks.com/">
+<meta property="og:title" content="కిటికీ · Kitiki — Telugu &amp; English books, delivered">
+<meta property="og:description" content="కథలోకి తొంగి చూడు · Telugu classics, new voices and English favourites, delivered across India and to NRI readers abroad.">
+<meta property="og:image" content="https://kitikibooks.com/img/og-image.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A boy reading at an open window with Chilaka the parrot · Kitiki">
+<meta property="og:locale" content="te_IN"><meta property="og:locale:alternate" content="en_IN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://kitikibooks.com/img/og-image.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BookStore", "name": "Kitiki", "alternateName": "కిటికీ", "url": "https://kitikibooks.com/", "logo": "https://kitikibooks.com/img/icon-512.png", "image": "https://kitikibooks.com/img/og-image.jpg", "description": "Online store for Telugu and English books, delivering across India and to NRI readers abroad.", "email": "hello@kitiki.in", "telephone": "+91-6281436158", "currenciesAccepted": "INR", "paymentAccepted": "UPI, Credit Card, Debit Card, Net Banking", "areaServed": "IN", "contactPoint": {"@type": "ContactPoint", "contactType": "customer support", "telephone": "+91-6281436158", "email": "hello@kitiki.in", "availableLanguage": ["Telugu", "English"]}}</script>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Kitiki">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="format-detection" content="telephone=no">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Telugu&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<!-- Generated: edit website/_template.html, then run `python3 _source/build.py` -->
+</head>
+<body>
+<div class="glow" aria-hidden="true"></div>
+
+<div class="thoranam" aria-hidden="true"></div>
+<div class="strip" aria-label="Offers"><div class="track" id="marq"></div></div>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#/" aria-label="Kitiki home">
+      <img class="light" src="img/brand/kitiki-logo-horizontal.svg" alt="కిటికీ Kitiki">
+      <img class="dark" src="img/brand/kitiki-logo-horizontal-dark-transparent.svg" alt="">
+    </a>
+    <div class="search" role="search">
+      <span class="ico" aria-hidden="true">🔍</span>
+      <input id="q" type="search" autocomplete="off" placeholder="ఏ కథ కోసం వెతుకుతున్నారు? · Search books, authors…" data-ph-en="Search Telugu &amp; English books, authors…" aria-label="Search books">
+      <kbd>/</kbd>
+      <div class="results" id="results" role="listbox"></div>
+    </div>
+    <nav class="links" aria-label="Main">
+      <a href="#/books"><span data-l="te">పుస్తకాలు</span><span data-l="en">Books</span></a><a href="#/collections"><span data-l="te">కలెక్షన్లు</span><span data-l="en">Collections</span></a><a href="#/books?sort=new"><span data-l="te">కొత్తవి</span><span data-l="en">New</span></a><a href="#/reading-room" class="nav-br">✨ <span data-l="te">చదువు గది</span><span data-l="en">Reading Room</span> <small class="new-tag">NEW</small></a>
+    </nav>
+    <div class="icons">
+      <button class="ibtn lang" id="langBtn" title="View in English" aria-label="Switch language">EN</button>
+      <button class="ibtn hide-m" id="lampBtn" title="లాంతరు mode (dark)" data-title-en="Lantern mode (dark)" aria-label="Toggle lantern mode">🪔</button>
+      <a class="ibtn hide-m" href="#/account" title="నా ఖాతా" data-title-en="My account" aria-label="My account">👤</a>
+      <a class="ibtn hide-m" href="#/wishlist" title="తర్వాత చదువుదాం" data-title-en="Saved for later" aria-label="Saved books">🤍<span class="badge" id="wishCount">0</span></a>
+      <button class="ibtn bag-btn" id="bagBtn" title="సంచి" data-title-en="Bag" aria-label="Open bag">👜<span class="badge" id="bagCount">0</span></button>
+    </div>
+  </div>
+</header>
+
+<main id="app"></main>
+
+<footer>
+  <div class="wrap">
+    <div class="fg">
+      <div>
+        <img src="img/brand/kitiki-logo-horizontal-dark-transparent.svg" alt="Kitiki" style="height:84px">
+        <p style="margin-top:14px;font-family:var(--serif);font-size:18px;max-width:340px"><span data-l="te">కథలోకి తొంగి చూడు. పాత క్లాసిక్స్, కొత్త గొంతులు, మీ గడప దాకా.</span><span data-l="en">Peek into the story. Telugu &amp; English books, old souls and new voices, delivered to your doorstep.</span></p>
+        <div style="display:flex;gap:10px;margin-top:16px;flex-wrap:wrap"><button class="btn ghost sm" data-install style="color:var(--sun);box-shadow:inset 0 0 0 2px var(--sun)">📲 App</button><a class="btn ghost sm" href="https://www.instagram.com/kitikibooks" target="_blank" rel="noopener me" style="color:var(--sun);box-shadow:inset 0 0 0 2px var(--sun)">📸 Instagram</a><a class="btn ghost sm" href="https://www.facebook.com/kitikibooks" target="_blank" rel="noopener me" style="color:var(--sun);box-shadow:inset 0 0 0 2px var(--sun)">👍 Facebook</a><a class="btn ghost sm" href="https://www.threads.net/@kitikibooks" target="_blank" rel="noopener me" style="color:var(--sun);box-shadow:inset 0 0 0 2px var(--sun)">@ Threads</a></div>
+      </div>
+      <div><h5><span data-l="te">షాప్</span><span data-l="en">Shop</span></h5><ul>
+        <li><a href="#/books"><span data-l="te">అన్ని పుస్తకాలు</span><span data-l="en">All books</span></a></li>
+        <li><a href="#/books?bl=te"><span data-l="te">తెలుగు పుస్తకాలు</span><span data-l="en">Telugu books</span></a></li>
+        <li><a href="#/books?bl=en"><span data-l="te">ఇంగ్లీష్ పుస్తకాలు</span><span data-l="en">English books</span></a></li>
+        <li><a href="#/collections"><span data-l="te">కలెక్షన్లు</span><span data-l="en">Collections</span></a></li>
+        <li><a href="#/reading-room">✨ <span data-l="te">చదువు గది</span><span data-l="en">Reading Room</span></a></li>
+        <li><a href="#/wishlist"><span data-l="te">సేవ్ చేసినవి</span><span data-l="en">Saved</span></a></li>
+        <li><a href="#/account/points"><span data-l="te">కిటికీ పాయింట్లు</span><span data-l="en">Kitiki points</span></a></li>
+        <li><a href="#/account"><span data-l="te">నా ఖాతా</span><span data-l="en">My account</span></a></li></ul></div>
+      <div><h5><span data-l="te">సహాయం</span><span data-l="en">Help</span></h5><ul>
+        <li><a href="#/page/about"><span data-l="te">మా కథ</span><span data-l="en">Our story</span></a></li>
+        <li><a href="#/account/orders"><span data-l="te">ఆర్డర్ ఎక్కడుంది?</span><span data-l="en">Track my order</span></a></li>
+        <li><a href="#/page/shipping"><span data-l="te">డెలివరీ & మార్పులు</span><span data-l="en">Shipping & returns</span></a></li>
+        <li><a href="#/page/faq"><span data-l="te">ప్రశ్నలు</span><span data-l="en">FAQ</span></a></li>
+        <li><a data-nri-wa target="_blank" rel="noopener" href="#">🌍 <span data-l="te">NRI / విదేశీ ఆర్డర్లు</span><span data-l="en">NRI / International orders</span></a></li>
+        <li><a href="#/page/privacy"><span data-l="te">గోప్యతా విధానం</span><span data-l="en">Privacy Policy</span></a></li>
+        <li><a href="#/page/terms"><span data-l="te">నిబంధనలు</span><span data-l="en">Terms &amp; Conditions</span></a></li>
+        <li><a href="#/page/refunds"><span data-l="te">రీఫండ్ &amp; రద్దు</span><span data-l="en">Refunds &amp; Cancellations</span></a></li>
+        <li><a href="#/page/grievance"><span data-l="te">ఫిర్యాదుల అధికారి</span><span data-l="en">Grievance Officer</span></a></li>
+        <li><a href="#/page/contact"><span data-l="te">మమ్మల్ని కలవండి</span><span data-l="en">Contact</span></a></li></ul></div>
+      <div><h5><span data-l="te">కిటికీలు</span><span data-l="en">Windows</span></h5><ul>
+        <li><a href="#/books?pillar=nestham"><span data-l="te">నేస్తం</span><span data-l="en">Friends</span></a></li>
+        <li><a href="#/books?pillar=payanam"><span data-l="te">పయనం</span><span data-l="en">Journeys</span></a></li>
+        <li><a href="#/books?pillar=moolalu"><span data-l="te">మూలాలు</span><span data-l="en">Roots</span></a></li>
+        <li><a href="#/books?pillar=gnanam"><span data-l="te">జ్ఞానం</span><span data-l="en">Wisdom</span></a></li>
+        <li><a href="#/books?pillar=kids"><span data-l="te">పిల్లల కిటికీ</span><span data-l="en">Kids</span></a></li></ul></div>
+    </div>
+    <div class="fine"><span>© 2026 Kitiki · <span data-l="te">తెలుగు పుస్తకాల కిటికీ</span><span data-l="en">Telugu &amp; English books</span> · <span class="seller-line"></span></span><span>Made with ❤️ &amp; chai in Telugu land · <a href="#/admin" style="opacity:.7">Admin</a></span></div>
+  </div>
+  <div class="bigword" aria-hidden="true">కిటికీ</div>
+</footer>
+
+<a class="wa" href="https://wa.me/910000000000" target="_blank" rel="noopener" aria-label="WhatsApp" id="waFloat"><span class="tip" id="waTip">WhatsApp</span><svg viewBox="0 0 32 32" fill="#fff"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.7L3 29l6.9-2.1c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.2 1.3-4-.3-.4a10.3 10.3 0 0 1-1.6-5.5C5.5 9.9 10.2 5.3 16 5.3S26.5 9.9 26.5 15.6 21.8 26 16 26zm5.8-7.7c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.6 8.6 0 0 1-4.3-3.7c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.1-1.2 2.8 1.2 3.2 1.4 3.5 2.4 3.6 5.8 5c2.2.9 3 1 4.1.8.7-.1 1.9-.8 2.2-1.5s.3-1.4.2-1.5-.3-.2-.6-.3z"/></svg></a>
+<div class="minibag" id="minibag" role="button" aria-label="Open bag"></div>
+<div class="chilaka-pop" id="chilakaPop" aria-live="polite"><div class="bird"></div><div class="say"></div></div>
+
+<nav class="tabbar" aria-label="Quick">
+  <a href="#/"><span class="i">🏠</span><span data-l="te">హోమ్</span><span data-l="en">Home</span></a>
+  <a href="#/books"><span class="i">📚</span><span data-l="te">పుస్తకాలు</span><span data-l="en">Books</span></a>
+  <button id="tabSearch"><span class="i">🔍</span><span data-l="te">వెతుకు</span><span data-l="en">Search</span></button>
+  <a href="#/wishlist"><span class="i">❤️</span><span data-l="te">సేవ్</span><span data-l="en">Saved</span></a>
+  <button id="tabBag"><span class="i">👜</span><span data-l="te">సంచి</span><span data-l="en">Bag</span><span class="badge" id="bagCount2">0</span></button>
+</nav>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="Bag">
+  <div class="dh"><h3 id="drawerTitle">మీ సంచి 👜</h3><button class="x" data-close aria-label="Close">✕</button></div>
+  <div class="ship" id="ship"></div>
+  <div class="items" id="items"></div>
+  <div class="df"><div class="tot"><span id="totalLbl">మొత్తం</span><span id="total">₹0</span></div><button class="btn" id="checkout">చెక్అవుట్ →</button></div>
+</aside>
+<div class="modal" id="modal" role="dialog" aria-modal="true"></div>
+<div class="lightbox" id="lightbox" role="dialog" aria-label="Cover"></div>
+<div class="toast" id="toast" role="status"></div>
+
+<!-- ===================== HOME PAGE ===================== -->
+<template id="tpl-home">
+<div class="wrap">
+  <section class="hero">
+    <div>
+      <span class="eyebrow">🪟 <span data-l="te">తెలుగు &amp; ఇంగ్లీష్ పుస్తకాల కిటికీ</span><span data-l="en">Telugu &amp; English books, delivered</span></span>
+      <h1 data-l="te">కథలోకి <span class="u">తొంగి<svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path d="M3 14 C50 4 120 4 197 11" stroke="#E8A317" stroke-width="7" fill="none" stroke-linecap="round"/></svg></span><br>చూడు</h1>
+      <h1 data-l="en">Peek into <span class="u">the story<svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path d="M3 14 C50 4 120 4 197 11" stroke="#E8A317" stroke-width="7" fill="none" stroke-linecap="round"/></svg></span></h1>
+      <p class="en"><span data-l="te">Every book is a window.</span><span data-l="en">కథలోకి తొంగి చూడు · Every book is a window.</span></p>
+      <p class="te"><span data-l="te">ఆ వేసవి సెలవులు, ఆ చందమామ, ఆ కిటికీ పక్కన కూర్చున్న మధ్యాహ్నాలు... గుర్తున్నాయా? ఆ కిటికీని మళ్ళీ తెరుస్తున్నాం, తెలుగు &amp; ఇంగ్లీష్ పుస్తకాలతో.</span><span data-l="en">Summer holidays, Chandamama, long afternoons by the window… remember? We’re opening that window again, with Telugu and English books delivered to your door.</span></p>
+      <div class="cta">
+        <a class="btn" href="#/books"><span data-l="te">పుస్తకాలు చూద్దాం →</span><span data-l="en">Browse books →</span></a>
+        <a class="btn ghost" href="#surprise">🎁 <span data-l="te">ఒక కిటికీ తెరువు</span><span data-l="en">Open a window</span></a>
+        <button class="btn ghost" data-install>📲 App</button>
+      </div>
+      <div class="trust">
+        <span>🚚 <span data-l="te">₹<span class="free-amt">799</span> పైన ఉచిత డెలివరీ</span><span data-l="en">Free delivery over ₹<span class="free-amt">799</span></span></span><span>📚 <span data-l="te">తెలుగు &amp; ఇంగ్లీష్</span><span data-l="en">Telugu &amp; English</span></span><span>🌍 <span data-l="te">NRI ఆర్డర్లు</span><span data-l="en">NRI orders</span></span><span>📦 <span data-l="te">జాగ్రత్తగా ప్యాకింగ్</span><span data-l="en">Packed with care</span></span>
+      </div>
+    </div>
+    <div class="hero-art">
+      <div class="halo"></div>
+      <div class="hero-mark hero-illus" role="img" aria-label="A boy reading by an open window with Chilaka the parrot"><img src="img/kitiki-hero.webp" alt="" width="1400" height="1060" fetchpriority="high"><button type="button" class="k-parrot" aria-label="Tap Chilaka for a book pick" style="left:69.0%;top:68.0%;width:16.0%;height:27.0%"></button></div>
+      <div class="bubble hide" id="bubble"></div>
+      <div class="hint"><span class="mini-parrot"></span> <span data-l="te">చిలకని నొక్కండి, ఒక పుస్తకం చెప్తుంది</span><span data-l="en">Tap Chilaka the parrot for a book pick</span></div>
+    </div>
+  </section>
+
+  <div class="muggu"></div>
+
+  <section class="blk reveal" id="languages">
+    <div class="head"><div><div class="kicker">Two languages · one window</div><h2><span data-l="te">తెలుగు &amp; ఇంగ్లీష్ పుస్తకాలు</span><span data-l="en">Telugu &amp; English books</span></h2><p class="sub"><span data-l="te">మనసుకు దగ్గరైన తెలుగు పుస్తకాలు, మన కథలకు ఇంగ్లీష్ అనువాదాలు, మీకు నచ్చే ఇంగ్లీష్ పుస్తకాలు. ఏ భాషలో చదువుదాం?</span><span data-l="en">Telugu classics and new voices, English translations of our stories, and English books you love. Which language today?</span></p></div></div>
+    <div class="langs" id="langCards"></div>
+  </section>
+
+  <section class="blk reveal" id="windows">
+    <div class="head"><div><div class="kicker">The five windows</div><h2><span data-l="te">ఏ కిటికీ తెరుద్దాం?</span><span data-l="en">Which window shall we open?</span></h2><p class="sub"><span data-l="te">నేస్తాలు, పయనాలు, మూలాలు, జ్ఞానం, పిల్లలు. ఈ రోజు మిమ్మల్ని పిలిచే కిటికీని ఎంచుకోండి.</span><span data-l="en">Friends, journeys, roots, wisdom and little ones. Pick the window that calls you today.</span></p></div><a class="more" href="#/collections"><span data-l="te">కలెక్షన్లు →</span><span data-l="en">Collections →</span></a></div>
+    <div class="pillars" id="pillars"></div>
+  </section>
+
+  <section class="blk reveal" id="best"><div class="panel">
+    <div class="head"><div><div class="kicker">Readers can't put these down</div><h2><span data-l="te">ఈ వారం టాప్ 10</span><span data-l="en">This week’s Top 10</span></h2></div><a class="more" href="#/books"><span data-l="te">అన్నీ చూడండి →</span><span data-l="en">See all →</span></a></div>
+    <div class="row ranked" id="ranked"></div>
+  </div></section>
+
+  <section class="blk reveal" id="moods"><div class="panel mint">
+    <div class="head"><div><div class="kicker">Stories for every mood</div><h2><span data-l="te">ఈ రోజు మీ మూడ్ ఏంటి?</span><span data-l="en">What’s your mood today?</span></h2></div></div>
+    <div class="chips" id="chips" role="tablist"></div>
+    <div class="grid" id="moodGrid"></div>
+  </div></section>
+
+  <section class="blk reveal" id="surprise">
+    <div class="surprise">
+      <div class="kicker">Can't decide?</div>
+      <h2><span data-l="te">ఒక కిటికీ తెరువు, ఒక కథ దొరుకుతుంది</span><span data-l="en">Open a window, find a story</span></h2>
+      <p class="sub"><span data-l="te">ఏ కిటికీ అయినా తెరవండి. ప్రతి దాని వెనక చిలక ఒక పుస్తకం దాచింది. మళ్ళీ నొక్కితే ఆ పుస్తకం చూడొచ్చు.</span><span data-l="en">Open any window. Chilaka has hidden a book behind each one. Tap again to see it.</span></p>
+      <div class="wins" id="wins"></div>
+      <div class="sill"></div>
+    </div>
+  </section>
+
+  <section class="blk reveal" id="regions">
+    <div class="head"><div><div class="kicker">Every region, its own voice</div><h2><span data-l="te">మన ఊరి కథలు</span><span data-l="en">Stories from our regions</span></h2><p class="sub"><span data-l="te">నాలుగు ప్రాంతాలు, నాలుగు యాసలు, ఒకే భాష. మీ ఊరు ఎంచుకోండి.</span><span data-l="en">Four regions, four dialects, one language. Pick your hometown.</span></p></div></div>
+    <div class="regions" id="regionTabs"></div>
+    <div class="row" id="regionRow"></div>
+  </section>
+
+  <section class="blk reveal">
+    <div class="head"><div><div class="kicker">Bundle &amp; save</div><h2><span data-l="te">కట్టగా కొంటే, తక్కువకే</span><span data-l="en">Buy the bundle, pay less</span></h2></div></div>
+    <div class="bundles" id="bundles"></div>
+  </section>
+
+  <section class="blk reveal" id="bookroom">
+    <div class="head"><div><div class="kicker">✨ New · Reading Room · coming soon</div><h2><span data-l="te">మీ చదువు మూల కోసం</span><span data-l="en">For your reading corner</span></h2><p class="sub"><span data-l="te">రోజుకో పద్యం క్యాలెండర్, కంచిపట్టు అంచు పుస్తకాలు, కలంకారీ బుక్‌మార్క్‌లు, లాంతరు దీపాలు. త్వరలో కిటికీలో.</span><span data-l="en">A verse-a-day tear-off calendar, Kanchipuram-pattern books, Kalamkari bookmarks, lantern lamps. Coming soon to Kitiki.</span></p></div><a class="more" href="#/reading-room"><span data-l="te">చదువు గది చూడండి →</span><span data-l="en">Visit the Reading Room →</span></a></div>
+    <div class="br-grid" id="brTeaser"></div>
+  </section>
+
+  <section class="blk reveal">
+    <div class="head"><div><div class="kicker">Books by price</div><h2><span data-l="te">జేబు ఖర్చుతో పుస్తకాలు</span><span data-l="en">Books for pocket money</span></h2><p class="sub"><span data-l="te">పుస్తకం కోసం జేబు ఖర్చు దాచుకున్న రోజులు గుర్తున్నాయా? ఈ షెల్ఫ్‌లు ఆ మాట నిలబెడతాయి.</span><span data-l="en">Remember saving pocket money for a book? These shelves keep that promise.</span></p></div></div>
+    <div class="pockets" id="pockets"></div>
+  </section>
+
+  <section class="blk reveal">
+    <div class="aotm">
+      <div class="avatar">ము</div>
+      <div>
+        <div class="kicker"><span data-l="te">ఈ నెల రచయిత · </span>Author of the month</div>
+        <h3><span data-l="te">ముళ్ళపూడి వెంకటరమణ</span><span data-l="en">Mullapudi Venkata Ramana</span></h3>
+        <div class="yrs">1931 – 2011 · <span data-l="te">హాస్యం, సినిమా, జ్ఞాపకాలు</span><span data-l="en">Humour, cinema, memoir</span></div>
+        <p class="bio"><span data-l="te">బుడుగుని సృష్టించిన వారు, బాపు గారి ప్రాణ స్నేహితుడు. ఆయన వాక్యం చదివితే పెదవుల మీద చిరునవ్వు ఆగదు.</span><span data-l="en">The creator of Budugu and Bapu’s lifelong friend. Read one sentence of his and you can’t stop smiling.</span></p>
+        <a class="btn" href="#/books?author=%E0%B0%AE%E0%B1%81%E0%B0%B3%E0%B1%8D%E0%B0%B3%E0%B0%AA%E0%B1%82%E0%B0%A1%E0%B0%BF%20%E0%B0%B5%E0%B1%86%E0%B0%82%E0%B0%95%E0%B0%9F%E0%B0%B0%E0%B0%AE%E0%B0%A3"><span data-l="te">ఆయన పుస్తకాలు →</span><span data-l="en">His books →</span></a>
+      </div>
+    </div>
+    <div class="authors" id="authors"></div>
+  </section>
+
+  <section class="quote reveal" aria-live="polite">
+    <div class="kicker">🦜 <span data-l="te">చిలక చెప్పింది · </span>one line, every week</div>
+    <div class="mark">“</div>
+    <p class="q" id="qt"></p>
+    <p class="who" id="qw"></p>
+    <div class="dots" id="qd"></div>
+  </section>
+
+  <section class="blk reveal">
+    <div class="band">
+      <img class="lamp" src="img/brand/kitiki-icon-dark.svg" alt="">
+      <div>
+        <div class="kicker">Old-school reading · New-school delivery</div>
+        <h2><span data-l="te">కరెంట్ పోయినా, కథ ఆగదు.</span><span data-l="en">Power cut? The story goes on.</span></h2>
+        <p><span data-l="te">లాంతరు వెలుగులో చదివిన రాత్రులు, అరుగు మీద తాతయ్య చెప్పిన కథలు, అద్దెకు తెచ్చుకున్న నవలలు. ఆ అనుభూతిని ఈ రాత్రి మళ్ళీ వెలిగిద్దాం.</span><span data-l="en">Nights reading by lantern light, grandpa’s stories on the front porch, novels borrowed from the lending library. Let’s light that feeling up again tonight.</span></p>
+        <button class="btn" id="lampBtn2">🪔 <span data-l="te">లాంతరు వెలిగించు</span><span data-l="en">Light the lantern</span></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="blk reveal" id="all">
+    <div class="head"><div><div class="kicker">The whole shelf</div><h2><span data-l="te">అన్ని పుస్తకాలు</span><span data-l="en">All books</span></h2></div><a class="more" href="#/books"><span data-l="te">పూర్తి షెల్ఫ్ చూడండి →</span><span data-l="en">See the whole shelf →</span></a></div>
+    <div class="grid" id="allGrid"></div>
+  </section>
+
+  <section class="blk reveal">
+    <div class="services">
+      <div class="svc"><span class="i">🚚</span><div><b><span data-l="te">ఉచిత డెలివరీ</span><span data-l="en">Free delivery</span></b><span><span data-l="te">₹<span class="free-amt">799</span> పైన ఆర్డర్లకు, దేశమంతటా</span><span data-l="en">On orders over ₹<span class="free-amt">799</span>, across India</span></span></div></div>
+      <a class="svc" data-nri-wa target="_blank" rel="noopener" href="#"><span class="i">🌍</span><div><b><span data-l="te">NRI / విదేశీ ఆర్డర్లు</span><span data-l="en">NRI &amp; international orders</span></b><span><span data-l="te">బల్క్ ఆర్డర్లు విదేశాలకు. WhatsApp లో అడగండి.</span><span data-l="en">Bulk orders shipped abroad. Ask us on WhatsApp.</span></span></div></a>
+      <div class="svc"><span class="i">🔁</span><div><b><span data-l="te">సులువుగా మార్చుకోండి</span><span data-l="en">Easy replacements</span></b><span><span data-l="te">పాడైన కాపీ వస్తే వెంటనే మారుస్తాం</span><span data-l="en">Damaged copy? We replace it right away</span></span></div></div>
+      <div class="svc"><span class="i">🎁</span><div><b><span data-l="te">బహుమతిగా పంపండి</span><span data-l="en">Send it as a gift</span></b><span><span data-l="te">మీ మాటలతో ఒక చీటీ కూడా</span><span data-l="en">With a note in your own words</span></span></div></div>
+    </div>
+  </section>
+
+  <section class="blk reveal" id="nri">
+    <div class="nri">
+      <span class="globe" aria-hidden="true">🌍</span>
+      <div class="txt"><small>NRI &amp; international orders</small>
+        <b><span data-l="te">విదేశాల్లో ఉన్నా తెలుగు పుస్తకాలు మీ చేతికి</span><span data-l="en">Telugu books, wherever you live</span></b>
+        <span><span data-l="te">USA, UK, కెనడా, ఆస్ట్రేలియా, గల్ఫ్... ఎక్కడ ఉన్నా బల్క్ ఆర్డర్లు, తెలుగు సంఘాలు, బడులు, గ్రంథాలయాలకు ప్రత్యేక ధరలు. WhatsApp లో చెప్పండి.</span><span data-l="en">Bulk orders for families, Telugu associations, schools and libraries abroad, with special pricing. Tell us on WhatsApp.</span></span></div>
+      <a class="btn green nri-wa" target="_blank" rel="noopener" data-nri-wa href="#">💬 <span data-l="te">WhatsApp లో అడగండి</span><span data-l="en">Chat on WhatsApp</span></a>
+    </div>
+  </section>
+
+  <section class="blk reveal">
+    <div class="news">
+      <div><div class="kicker" style="color:var(--teak)">Every Sunday</div><h2><span data-l="te">ప్రతి వారం ఒక కొత్త కిటికీ</span><span data-l="en">A new window every week</span></h2>
+        <p><span data-l="te">ప్రతి ఆదివారం ఉదయం, మీ కాఫీతో పాటు ఒక పుస్తకం, దాని వెనక కథ. స్పామ్ లేదు, కథలు మాత్రమే.</span><span data-l="en">One handpicked book and the story behind it, every Sunday morning with your coffee. No spam, only stories.</span></p></div>
+      <form id="newsForm"><input type="email" required placeholder="మీ email" data-ph-en="Your email" aria-label="Email"><button class="btn"><span data-l="te">చేరండి</span><span data-l="en">Join</span></button></form>
+      <p class="consent-note news-consent"><span data-l="te">సైన్ అప్ చేస్తే వారానికి ఒక email పంపడానికి అంగీకరిస్తున్నారు; ఎప్పుడైనా ఆపేయొచ్చు. <a href="#/page/privacy">గోప్యతా విధానం</a></span><span data-l="en">By signing up you agree to one email a week; unsubscribe any time. <a href="#/page/privacy">Privacy Policy</a></span></p>
+    </div>
+  </section>
+</div>
+</template>
+
+<script src="firebase-config.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
